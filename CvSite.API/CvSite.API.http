@@ -1,0 +1,11 @@
+@CvSite.API_HostAddress = http://localhost:5062
+
+GET {{CvSite.API_HostAddress}}/api/GitHub/portfolio
+Accept: application/json
+
+###
+
+GET {{CvSite.API_HostAddress}}/api/GitHub/search?name=octokit&language=CSharp
+Accept: application/json
+
+###
